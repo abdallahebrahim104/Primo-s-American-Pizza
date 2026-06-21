@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Primo's American Pizza</title>
+<meta name="description" content="Primo's American Pizza — بيتزا أمريكية أصلية. اطلب دلوقتي من اقرب فرع ليك.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rye&family=Oswald:wght@400;500;600;700&family=Mulish:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="preloader" class="site-preloader">
+  <div class="preloader-content">
+    <img src="logoo.png" alt="Primo's Pizza Logo" class="preloader-logo">
+    <div class="progress-bar-container">
+      <div class="progress-bar-fill"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ NOISE / GRAIN OVERLAY ============ -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ============ TOP BAR ============ -->
+<div class="topbar">
+  <div class="topbar__inner">
+    <a href="tel:19414" class="topbar__phone">
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.36 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      19414
+    </a>
+    <p class="topbar__msg">"True Craft. Pure Ingredients. Zero Compromise."</p>
+    <a href="#branches" class="topbar__branches">Our branches</a>
+  </div>
+</div>
+
+<!-- ============ HEADER / NAV ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="site-header__inner">
+    <a href="#top" class="brand">
+      <img src="logoo.png" alt="Primo's American Pizza" class="brand__logo">
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#sides">Sides</a>
+      <a href="#salads">Salads</a>
+      <a href="#pizza">Pizza</a>
+      <a href="#beverages">Beverages</a>
+      <a href="#dessert">Dessert</a>
+      <a href="#branches">Branches</a>
+    </nav>
+    <a href="tel:19414" class="btn btn--order">
+      <span>order now | اطلب دلوقتي</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+ <section class="hero">
+  <div class="hero_spark hero_spark--1" aria-hidden="true">✦</div>
+  <div class="hero_spark hero_spark--2" aria-hidden="true">✦</div>
+  
+  <div class="hero__inner">
+    
+    <div class="hero__column-text">
+      <p class="eyebrow">بيتزا أمريكية أصلية · من الفرن لقلبك</p>
+      <h1 class="hero__title">Got Pizza on  Your Mind?</h1>
+      <h2 class="hero__sub">"Get Your Pizza Fix Right Now!"</h2>
+      
+      <div class="hero__cta">
+        <a href="tel:19414" class="btn btn--outline">Call 19414</a>
+        <a href="#menu" class="btn btn--primary">View the menu</a>
+      </div>
+      
+      <ul class="hero__badges">
+        <li>Fresh from the oven</li>
+        <li>Fast delivery</li>
+        <li>10+ branches</li>
+      </ul>
+    </div>
+    
+    <div class="hero__column-media">
+      <img src="19414.png" alt="نشابه" class="hero__banner-img">
+    </div>
+
+  </div>
+</section>
+  <!-- ============ INTRO STRIP ============ -->
+  <section class="intro-strip">
+    <div class="intro-strip__inner">
+      <p>Fresh dough prepared every day. Signature sauce made in-house. Perfectly melted mozzarella. Every pizza is handcrafted with passion, care, and love. </p>
+      <span class="intro-strip__sign">Primo's Kitchen</span>
+    </div>
+  </section>
+
+  <!-- ============ SIDES ============ -->
+  <section class="menu-section menu-section--tan" id="sides">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="section-head__eyebrow">Every order begins with it</span>
+        <h2 class="section-head__title">| <span>SIDES</span></h2>
+        <div class="rollpin-divider" aria-hidden="true"></div>
+      </div>
+
+      <div class="card-grid card-grid--4">
+        <article class="food-card">
+          <div class="food-card__img"><img src="Fries.jpg" alt="فرايز" loading="lazy"></div>
+          <div class="food-card__body">
+            <h3>فرايز <span class="food-card__en">Fries</span></h3>
+            <p>تقدم مع صوص من اختيارك</p>
+          </div>
+          <div class="food-card__price">55 <small>ج.م</small></div>
+        </article>
+
+        <article class="food-card">
+          <div class="food-card__img"><img src="Paff.png" alt="بافلو تشيكن وينجز" loading="lazy"></div>
+          <div class="food-card__body">
+            <h3>بافلو تشيكن وينجز <span class="food-card__en">Buffalo Wings (6pcs)</span></h3>
+            <p>اجنحة دجاج بصوص البافلو الحار، تقدم مع بلو تشيز دريسينج</p>
+          </div>
+          <div class="food-card__price">90<small>ج.م</small></div>
+        </article>
+
+        <article class="food-card">
+          <div class="food-card__img"><img src="potato.png" alt="بطاطس ويدجز" loading="lazy"></div>
+          <div class="food-card__body">
+            <h3>بطاطس ويدجز <span class="food-card__en">Potato Wedges</span></h3>
+            <p>تقدم مع صوص من اختيارك</p>
+          </div>
+          <div class="food-card__price">85<small>ج.م</small></div>
+        </article>
+
+        <article class="food-card">
+          <div class="food-card__img"><img src="bbq.png" alt="باربكيو تشيكن وينجز" loading="lazy"></div>
+          <div class="food-card__body">
+            <h3>باربكيو تشيكن وينجز <span class="food-card__en">BBQ Wings (6pcs)</span></h3>
+            <p>اجنحة دجاج بصوص الباربكيو، تقدم مع رانش دريسينج</p>
+          </div>
+          <div class="food-card__price">80 <small>ج.م</small></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SALADS ============ -->
+  <section class="menu-section menu-section--tan" id="salads">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="section-head__eyebrow">Light and fresh</span>
+        <h2 class="section-head__title">|<span>SALADS</span></h2>
+        <div class="rollpin-divider" aria-hidden="true"></div>
+      </div>
+
+      <div class="list-grid">
+        <div class="list-row">
+          <div class="list-row__text">
+            <h3>Coleslaw<span class="list-row__en">كلو سلو</span></h3>
+            <p>كرنب، جزر، مايونيز، لبن، سكر</p>
+          </div>
+          <div class="list-row__price">35</div>
+        </div>
+        <div class="list-row">
+          <div class="list-row__text">
+            <h3>Potato Mayo Salad<span class="list-row__en">سلطه بطاطس مايونيز</span></h3>
+            <p>بطاطس مكعبات، مايونيز دريسنج (زبادي، مايونيز، سكر، كرفس، خيار مخلل)</p>
+          </div>
+          <div class="list-row__price">35</div>
+        </div>
+        <div class="list-row">
+          <div class="list-row__text">
+            <h3> Green Bean Salad<span class="list-row__en">سلطه فاصوليا</span></h3>
+            <p>فاصوليا خضراء، بصل أحمر، شبت، كرفس</p>
+          </div>
+          <div class="list-row__price">35</div>
+        </div>
+        <div class="list-row">
+          <div class="list-row__text">
+            <h3>Russian Salad<span class="list-row__en">سلطه روسي</span></h3>
+            <p>بطاطس مكعبات، بسلة، جزر، ذرة حلوة، مايونيز دريسنج</p>
+          </div>
+          <div class="list-row__price">40</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PIZZA INTRO / CATEGORY NAV ============ -->
+  <section class="pizza-banner" id="pizza">
+    <div class="pizza-banner__inner">
+      <span class="section-head__eyebrow">Main menu</span>
+      <h2 class="pizza-banner__title">Choose the Pizza That's Calling Your Name</h2>
+      <div class="pizza-tabs" id="pizzaTabs">
+        <a href="#veg-cheese" class="pizza-tab is-active" data-tab="veg-cheese">Vegetables and cheese</a>
+        <a href="#chicken" class="pizza-tab" data-tab="chicken">Chicken</a>
+        <a href="#meat" class="pizza-tab" data-tab="meat">Meat</a>
+        <a href="#specialty" class="pizza-tab" data-tab="specialty">Specialty</a>
+        <a href="#seafood" class="pizza-tab" data-tab="seafood">Sea Food</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VEG / CHEESE PIZZA ============ -->
+  <section class="menu-section menu-section--dark" id="veg-cheese">
+    <div class="section-inner">
+      <div class="section-head section-head--light">
+        <span class="section-head__eyebrow">خضروات &amp; جبنه</span>
+        <h2 class="section-head__title">VEGETARIAN &amp; CHEESE</h2>
+        <div class="rollpin-divider rollpin-divider--light" aria-hidden="true"></div>
+      </div>
+
+      <div class="pizza-grid">
+        <article class="pizza-card">
+          <div class="pizza-card__img"><img src="veg-img.png" alt="بيتزا خضروات" loading="lazy"></div>
+          <div class="pizza-card__body">
+            <h3>Vegetables Pizza<span class="pizza-card__en">بيتزا خضروات</span></h3>
+            <p>صوص الطماطم، موتزاريلا، فلفل أخضر، زيتون أسود</p>
+            <div class="size-price">
+              <div><span>S</span>110</div>
+              <div><span>M</span>155</div>
+              <div><span>L</span>225</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pizza-card">
+          <div class="pizza-card__img"><img src="mish.png" alt="بيتزا مشروم" loading="lazy"></div>
+          <div class="pizza-card__body">
+            <h3>Mushroom Pizza<span class="pizza-card__en">بيتزا مشروم</span></h3>
+            <p>صوص الطماطم، موتزاريلا، مشروم فريش، فلفل أخضر، زيتون أسود</p>
+            <div class="size-price">
+              <div><span>S</span>115</div>
+              <div><span>M</span>170</div>
+              <div><span>L</span>240</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pizza-card">
+          <div class="pizza-card__img"><img src="mar.png" alt="بيتزا مارجريتا" loading="lazy"></div>
+          <div class="pizza-card__body">
+            <h3>Margherita Pizza<span class="pizza-card__en">بيتزا مارجريتا</span></h3>
+            <p>صوص الطماطم، موتزاريلا</p>
+            <div class="size-price">
+              <div><span>S</span>110</div>
+              <div><span>M</span>150</div>
+              <div><span>L</span>220</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pizza-card">
+             <span class="badge-new">Best</span>
+          <div class="pizza-card__img"><img src="chez.png" alt="بيتزا تشيز لافرز" loading="lazy"></div>
+          <div class="pizza-card__body">
+            <h3>Cheese Lovers Pizza<span class="pizza-card__en">بيتزا تشيز لافرز</span></h3>
+            <p>صوص الطماطم، موتزاريلا، رومي، جودة، ريكفورد</p>
+            <div class="size-price">
+              <div><span>S</span>135</div>
+              <div><span>M</span>195</div>
+              <div><span>L</span>275</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CHICKEN PIZZA ============ -->
+  <section class="menu-section menu-section--tan" id="chicken">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="section-head__eyebrow">بيتزا تشيكن</span>
+        <h2 class="section-head__title">CHICKEN PIZZA</h2>
+        <div class="rollpin-divider" aria-hidden="true"></div>
+      </div>
+
+      <div class="pizza-grid">
+        <article class="pizza-card">
+            <span class="badge-new">Best</span>
+          <div class="pizza-card__img"><img src="chr.png" alt="بيتزا تشيكن رانش" loading="lazy"></div>
+          <div class="pizza-card__body">
+            <h3>Chicken Ranch Pizza<span class="pizza-card__en">بيتزا تشيكن رانش</span></h3>
+            <p>صوص الطماطم، صدور دجاج، موتزاريلا، فلفل أخضر، زيتون أسود، صوص الرانش</p>
+            <div class="size-price">
+              <div><span>S</span>160</div>
+              <div><span>M</span>220</div>
+              <div><span>L</span>300</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pizza-card">
+          <div class="pizza-card__img"><img src="bbq pizz.png" alt="بيتزا تشيكن باربيكيو" loading="lazy"></div>
+          <div class="pizza-card__body">
+            <h3>Chicken BBQ Pizza<span class="pizza-card__en">بيتزا تشيكن باربيكيو</span></h3>
+            <p>صوص الطماطم، صدور دجاج، هوت دوج، موتزاريلا، فلفل أخضر، زيتون أسود، صوص الباربيكيو</p>
+            <div class="size-price">
+              <div><span>S</span>160</div>
+              <div><span>M</span>220</div>
+              <div><span>L</span>300</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pizza-card">
+            <span class="badge-new">Spicy</span>
+          <div class="pizza-card__img"><img src="duk.png" alt="بيتزا تشيكن دك" loading="lazy"></div>
+          <div class="pizza-card__body">
+            <h3>Chicken Duck Pizza<span class="pizza-card__en">بيتزا تشيكن دك</span></h3>
+            <p>صوص الطماطم، تشيكن بوب كورن، بيكون البط المدخن، موتزاريلا، فلفل أخضر، بافلو رانش صوص</p>
+            <div class="size-price">
+              <div><span>S</span>185</div>
+              <div><span>M</span>260</div>
+              <div><span>L</span>350</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pizza-card pizza-card--new">
+          <span class="badge-new">New | Spicy</span>
+          <div class="pizza-card__img"><img src="nash.png" alt="الناشفيل بيتزا" loading="lazy"></div>
+          <div class="pizza-card__body">
+            <h3>Nashville Pizza<span class="pizza-card__en">الناشفيل بيتزا</span></h3>
+            <p>تشيكن تيندرز، صلصة، خيار مخلل، بصل مكرمل، صوص وتوابل ناشفيل، موتزاريلا</p>
+            <div class="size-price">
+              <div><span>S</span>170</div>
+              <div><span>M</span>240</div>
+              <div><span>L</span>330</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MEAT PIZZA ============ -->
+  <section class="menu-section menu-section--dark" id="meat">
+    <div class="section-inner">
+      <div class="section-head section-head--light">
+        <span class="section-head__eyebrow">بيتزا لحوم</span>
+        <h2 class="section-head__title">MEAT PIZZA</h2>
+        <div class="rollpin-divider rollpin-divider--light" aria-hidden="true"></div>
+      </div>
+
+      <div class="pizza-grid">
+        <article class="pizza-card pizza-card--new">
+          
+          <div class="pizza-card__img"><img src="bijin.png" alt="بيتزا بيكين" loading="lazy"></div>
+          <div class="pizza-card__body">
+            <h3>Beijing Pizza<span class="pizza-card__en">بيتزا بيكين</span></h3>
+            <p>بيكين هوت دوج، موتزاريلا، مع صوص الباربيكيو</p>
+            <div class="size-price">
+              <div><span>S</span>160</div>
+              <div><span>M</span>220</div>
+              <div><span>L</span>300</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pizza-card">
+          <div class="pizza-card__img"><img src="pp.png" alt="بيتزا دبل بيبروني" loading="lazy"></div>
+          <div class="pizza-card__body">
+            <h3>Double Pepperoni Pizza<span class="pizza-card__en">بيتزا دبل بيبروني</span></h3>
+            <p>صوص الطماطم، دبل بيف بيبروني، موتزاريلا</p>
+            <div class="size-price">
+              <div><span>S</span>160</div>
+              <div><span>M</span>220</div>
+              <div><span>L</span>300</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pizza-card">
+            <span class="badge-new">Best</span>
+          <div class="pizza-card__img"><img src="super.png" alt="بيتزا سوبر سوبريم" loading="lazy"></div>
+          <div class="pizza-card__body">
+            <h3>Super Supreme Pizza<span class="pizza-card__en">بيتزا سوبر سوبريم</span></h3>
+            <p>صوص الطماطم، بيبروني، لحم مفروم صافي، مشروم فريش، موتزاريلا، بصل، فلفل أخضر، زيتون أسود</p>
+            <div class="size-price">
+              <div><span>S</span>160</div>
+              <div><span>M</span>220</div>
+              <div><span>L</span>300</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pizza-card">
+          <div class="pizza-card__img"><img src="past.png" alt="بيتزا بسطرمة" loading="lazy"></div>
+          <div class="pizza-card__body">
+            <h3>Pastrami Pizza<span class="pizza-card__en">بيتزا بسطرمة</span></h3>
+            <p>صوص الطماطم، بسطرمة، موتزاريلا، فلفل أخضر، زيتون أسود</p>
+            <div class="size-price">
+              <div><span>S</span>130</div>
+              <div><span>M</span>185</div>
+              <div><span>L</span>260</div>
+            </div>
+          </div>
+        </article>
+        <article class="pizza-card">
+          <div class="pizza-card__img"><img src="traf.png" alt="بيتزا ترافيل برجر" loading="lazy"></div>
+          <div class="pizza-card__body">
+            <h3>Truffle Burger Pizza<span class="pizza-card__en">بيتزا ترافيل برجر</span></h3>
+            <p>صوص طماطم، ميني برجر، موتزاريلا، مشروم فريش، فلفل أخضر، تورافيل مايو صوص</p>
+            <div class="size-price">
+              <div><span>S</span>195</div>
+              <div><span>M</span>280</div>
+              <div><span>L</span>380</div>
+            </div>
+          </div>
+        </article>
+        <article class="pizza-card">
+            <span class="badge-new">Best</span>
+          <div class="pizza-card__img"><img src="spr.png" alt="بيتزا سموكي برجر" loading="lazy"></div>
+          <div class="pizza-card__body">
+            <h3>Smoky Burger Pizza<span class="pizza-card__en">بيتزا سموكي برجر</span></h3>
+            <p>صوص الطماطم، برجر، أمريكان تشيز، موتزاريلا، فلفل أخضر، خيار مخلل، سموكي صوص</p>
+            <div class="size-price">
+              <div><span>S</span>160</div>
+              <div><span>M</span>220</div>
+              <div><span>L</span>300</div>
+            </div>
+          </div>
+        </article>
+         <article class="pizza-card">
+          <div class="pizza-card__img"><img src="smoked.png" alt="بيتزا سموكد" loading="lazy"></div>
+          <div class="pizza-card__body">
+            <h3>>Smoked Pizza<span class="pizza-card__en">بيتزا سموكد</span></h3>
+            <p>صوص الطماطم، زيتون أسود، بيف مدخن، رومي مدخن، موتزاريلا، فلفل أخضر</p>
+            <div class="size-price">
+              <div><span>S</span>135</div>
+              <div><span>M</span>195</div>
+              <div><span>L</span>275</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SPECIALTY PIZZA ============ -->
+  <section class="menu-section menu-section--dark" id="specialty">
+    <div class="section-inner">
+      <div class="section-head section-head--light">
+        <span class="section-head__eyebrow">Sweet &amp; Sour Pizza</span>
+        <h2 class="section-head__title">SPECIALTY PIZZA</h2>
+        <div class="rollpin-divider rollpin-divider--light" aria-hidden="true"></div>
+      </div>
+
+      <div class="pizza-grid">
+       
+
+        <article class="pizza-card pizza-card--new">
+          <span class="badge-new">New</span>
+          <div class="pizza-card__img"><img src="sewt.png" alt="بيتزا سويت اند ساور" loading="lazy"></div>
+          <div class="pizza-card__body">
+            <h3>Sweet &amp; Sour Pizza<span class="pizza-card__en">"بيتزا سويت اند ساور"</span></h3>
+            <p>لبنة، موتزاريلا، عسل نحل</p>
+            <div class="size-price">
+              <div><span>S</span>—</div>
+              <div><span>M</span>175</div>
+              <div><span>L</span>250</div>
+            </div>
+          </div>
+        </article>
+
+        
+
+       
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SEAFOOD PIZZA ============ -->
+  <section class="menu-section menu-section--red" id="seafood">
+    <div class="section-inner">
+      <div class="section-head section-head--light">
+        <span class="section-head__eyebrow">بيتزا سي فود</span>
+        <h2 class="section-head__title">SEAFOOD PIZZA</h2>
+        <div class="rollpin-divider rollpin-divider--light" aria-hidden="true"></div>
+      </div>
+
+      <div class="pizza-grid pizza-grid--2">
+        <article class="pizza-card pizza-card--onred">
+          <div class="pizza-card__img"><img src="tuna.png" alt="بيتزا تونة" loading="lazy"></div>
+          <div class="pizza-card__body">
+            <h3>Tuna Pizza<span class="pizza-card__en">بيتزا تونة</span></h3>
+            <p>صوص الطماطم، تونة، موتزاريلا، فلفل أخضر، زيتون أسود</p>
+            <div class="size-price">
+              <div><span>S</span>160</div>
+              <div><span>M</span>220</div>
+              <div><span>L</span>300</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pizza-card pizza-card--onred">
+            <span class="badge-new"> 1# Best</span>
+          <div class="pizza-card__img"><img src="sea.png" alt="بيتزا سي رانش" loading="lazy"></div>
+          <div class="pizza-card__body">
+            <h3>Sea Ranch Pizza<span class="pizza-card__en">بيتزا سي رانش</span></h3>
+            <p>صوص الطماطم، جمبري، كابوريا، موتزاريلا، فلفل أخضر، زيتون أسود، صوص الرانش</p>
+            <div class="size-price">
+              <div><span>S</span>195</div>
+              <div><span>M</span>280</div>
+              <div><span>L</span>380</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ADD-ONS ============ -->
+  <section class="menu-section menu-section--tan" id="addons">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="section-head__eyebrow">أضف لمستك الخاصة</span>
+        <h2 class="section-head__title">| <span>ADD-ONS</span></h2>
+        <div class="rollpin-divider" aria-hidden="true"></div>
+      </div>
+
+      <div class="addons-grid">
+        <div class="addon-row">
+          <p>تونة، مشروم |Tuna, mushrooms</p>
+          <div class="size-price"><div><span>S</span>30</div><div><span>M</span>35</div><div><span>L</span>38</div></div>
+        </div>
+        <div class="addon-row">
+          <p>لحوم، جبنة، كابوريا، دجاج | Meat, cheese, crab, chicken</p>
+          <div class="size-price"><div><span>S</span>32</div><div><span>M</span>37</div><div><span>L</span>40</div></div>
+        </div>
+        <div class="addon-row">
+          <p>هالبينو، خضروات | Jalapeños, vegetables</p>
+          <div class="size-price"><div><span>S</span>6</div><div><span>M</span>8</div><div><span>L</span>10</div></div>
+        </div>
+        <div class="addon-row addon-row--flat">
+          <p>صوص رانش / باربكيو / سموكي | Ranch / BBQ / Smoky sauce</p>
+          <div class="flat-price">20 ج.م</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BEVERAGES ============ -->
+  <section class="menu-section menu-section--dark" id="beverages">
+    <div class="section-inner">
+      <div class="section-head section-head--light">
+        <span class="section-head__eyebrow">مشروبات</span>
+        <h2 class="section-head__title">BEVERAGES</h2>
+        <div class="rollpin-divider rollpin-divider--light" aria-hidden="true"></div>
+      </div>
+
+      <div class="list-grid list-grid--light">
+        <div class="list-row list-row--light">
+          <div class="list-row__text"><h3>Orange Juice<span class="list-row__en">عصير برتقال</span></h3></div>
+          <div class="list-row__price">40</div>
+        </div>
+        <div class="list-row list-row--light">
+          <div class="list-row__text"><h3>Mango Juice<span class="list-row__en">
+عصير مانجو</span></h3></div>
+          <div class="list-row__price">50</div>
+        </div>
+        <div class="list-row list-row--light">
+          <div class="list-row__text"><h3>Primos Soda<span class="list-row__en">بريموز صودا (كولا، خوخ، ليمون)</span></h3></div>
+          <div class="list-row__price">20</div>
+        </div>
+        <div class="list-row list-row--light">
+          <div class="list-row__text"><h3>Mineral Water<span class="list-row__en">مياه معدنية صغيرة</span></h3></div>
+          <div class="list-row__price">10</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DESSERT ============ -->
+  <section class="dessert-section" id="dessert">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="section-head__eyebrow">Try our new dessert, a sweet twist made to steal the spotlight (and your heart).</span>
+        <h2 class="section-head__title">|<span>DESSERT </span></h2>
+        <p class="dessert-tagline">New sweet treats, crafted to steal the spotlight — and your heart</p>
+        <div class="rollpin-divider" aria-hidden="true"></div>
+      </div>
+
+     <div class="dessert-grid">
+  
+  <article class="dessert-card">
+    <div class="dessert-card__img">
+      <img src="blueberyyy.png" alt="Blueberry Cake"> </div>
+    <div class="dessert-card__content">
+      <h3>Blueberry Mille-Feuille &amp; Milk Cake</h3>
+      <span class="dessert-card__en">بلوبيري ميل-فاي وكيك اللبن</span>
+      <div class="dessert-card__price">145 </div>
+    </div>
+  </article>
+
+  <article class="dessert-card">
+    <div class="dessert-card__img">
+      <img src="razzzzzz.png" alt="Raspberry Cake"> </div>
+    <div class="dessert-card__content">
+      <h3>Raspberry Mille-Feuille &amp; Milk Cake</h3>
+      <span class="dessert-card__en">رازبيري ميل-فاي وكيك اللبن</span>
+      <div class="dessert-card__price">130 </div>
+    </div>
+  </article>
+
+  <article class="dessert-card dessert-card--feature">
+    <div class="dessert-card__img">
+      <img src="brownis.png" alt="Brownies"> </div>
+    <div class="dessert-card__content">
+      <h3>Brownies, Cookie & Belgian Chocolate</h3>
+      <span class="dessert-card__en">براونيز بالكوكيز والشوكولاتة البلجيكية</span>
+      <div class="dessert-card__price">180</div>
+    </div>
+  </article>
+
+  <article class="dessert-card">
+    <div class="dessert-card__img">
+      <img src="mango.png" alt="Mango Tiramisu"> </div>
+    <div class="dessert-card__content">
+      <h3>Mango &amp; Coconut Tiramisu</h3>
+      <span class="dessert-card__en">مانجو وجوز هند تيراميسو</span>
+      <div class="dessert-card__price">150</div>
+    </div>
+  </article>
+
+  <article class="dessert-card">
+    <div class="dessert-card__img">
+      <img src="lemonnn.png" alt="Lemon Tiramisu"> </div>
+    <div class="dessert-card__content">
+      <h3>Lemon Tiramisu</h3>
+      <span class="dessert-card__en">ليمون تيراميسو</span>
+      <div class="dessert-card__price">90</div>
+    </div>
+  </article>
+
+</div>
+  </section>
+
+  <!-- ============ DELIVERY STRIP ============ -->
+  <section class="delivery-strip">
+    <div class="delivery-strip__inner">
+      <img src="div.png" alt="ديلفري برايمو'ز" class="delivery-strip__img">
+      <div class="delivery-strip__text">
+        <h2>From the oven to the door</h2>
+        <p>Order online or call us, and we'll send you your order piping hot, just like it came out of the oven.</p>
+        <a href="tel:19414" class="btn btn--primary">19414</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="branches-section" id="branches">
+  <div class="branches-container">
+    
+    <div class="decor-element skateboard" aria-hidden="true">🛹</div> <div class="decor-element arrow-pointer" aria-hidden="true">↗</div>
+    <div class="decor-element stamp-badge" aria-hidden="true">
+      <small>CREATING SMILES<br>ONE SLICE AT A TIME</small>
+    </div>
+
+    <div class="branches-header">
+      <span class="eyebrow">فروعنا</span>
+      <h2 class="title">OUR BRANCHES</h2>
+      <div class="dash-line"></div>
+    </div>
+
+    <div class="branches-table">
+      
+      <div class="table-row">
+        <div class="table-cell cell-left">Heliopolis <span>•</span></div>
+        <div class="table-cell cell-right"><span>•</span> Nasr City</div>
+      </div>
+      
+      <div class="table-row">
+        <div class="table-cell cell-left">New Cairo <span>•</span></div>
+        <div class="table-cell cell-right"><span>•</span> Dokki</div>
+      </div>
+      
+      <div class="table-row">
+        <div class="table-cell cell-left">Maadi <span>•</span></div>
+        <div class="table-cell cell-right"><span>•</span> Obour</div>
+      </div>
+      
+      <div class="table-row">
+        <div class="table-cell cell-left">Sheikh Zayed <span>•</span></div>
+        <div class="table-cell cell-right"><span>•</span> Madinaty</div>
+      </div>
+      
+      <div class="table-row">
+        <div class="table-cell cell-left">6<sup>th</sup> of October <span>•</span></div>
+        <div class="table-cell cell-right"><span>•</span> Shoubra</div>
+      </div>
+      
+      <div class="table-row">
+        <div class="table-cell cell-left">Al-Shams <span>•</span></div>
+        <div class="table-cell cell-right"><span>•</span> Downtown</div>
+      </div>
+      
+      <div class="table-row">
+        <div class="table-cell cell-left highlight-cell">Alexandria Smouha<br><span>•</span></div>
+        <div class="table-cell cell-right"><span>•</span> Administrative Capital</div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <img src="logoo.png" alt="Primo's American Pizza" class="site-footer__logo">
+    <p class="site-footer__tag">CRAFTED WITH LOVE — FROM OVEN TO HEART — ONE MORE SLICE</p>
+    <div class="site-footer__contact">
+      <a href="tel:19414">19414</a>
+      <a href="https://www.facebook.com/primospizzame?locale=en_GB">info@primospizza.org</a>
+    </div>
+    <p class="site-footer__legal">السجل الضريبي: 431-433-704 &nbsp;·&nbsp; الأسعار شاملة الضريبة</p>
+    <p class="site-footer__copy">© 2026 Primo's American Pizza. جميع الحقوق محفوظة.</p>
+  </div>
+</footer>
+
+<a href="tel:19414" class="mobile-order-bar">
+  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.36 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+  اطلب دلوقتي — 19414
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
